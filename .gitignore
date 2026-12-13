@@ -1,0 +1,12 @@
+
+# Build output
+Debug/
+Release/
+
+# IDE temporary files
+.settings/
+.metadata/
+
+# Operating system files
+.DS_Store
+Thumbs.db
