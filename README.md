@@ -4,7 +4,6 @@ An STM32-based door security alarm prototype developed using the **STM32G431CBU6
 
 The system monitors a normally-open (NO) magnetic reed switch. When the system is armed, moving the magnet away from the reed switch opens the contact and causes the alarm to activate. The alarm remains active until the user presses the DISARM button.
 
-> **Project status:** Completed prototype. Confirm the pin assignments and hardware details below against the final hardware before publishing.
 
 ## Features
 
@@ -38,7 +37,7 @@ The alarm is latched: closing the door does not silence it. The user must press 
 - Normally-open (NO) magnetic reed switch
 - ARM and DISARM push buttons
 - Green and red LEDs with current-limiting resistors
-- Buzzer (use a suitable transistor driver if its current exceeds the MCU GPIO pin rating)
+- Buzzer
 - Breadboard and jumper wires
 
 ## Pin Configuration
@@ -113,9 +112,8 @@ Expected project files include:
 - `.project` and `.cproject` — Eclipse-based IDE project settings
 - Linker script (`*.ld`)
 - `README.md` — project documentation
-- `Documentation/` — circuit photographs and wiring/diagram files, if available
+- `Documentation/` — circuit photographs and wiring/diagram file
 
-Generated build output such as `Debug/` and `Release/` is normally excluded from version control.
 
 ## Build and Flash
 
